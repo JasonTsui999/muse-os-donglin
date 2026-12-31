@@ -1,6 +1,6 @@
 # Muse OS · 东林哥同款版
 
-![Muse OS 桌面](https://muse.ai/files/1443036535567886/1772053700983766/4v9e2l9kh5p8xzfpwkrcjwp4/image-5b337410.png)
+![Muse OS 桌面](desktop.png)
 
 给你的 Muse 装一个操作系统：桌面、文件管理、拖拽上传、终端、代码编辑器、系统监控、回收站、ZIP 导出，黏土 3D 可爱图标，淡绿 + 橘黄配色。
 
@@ -22,7 +22,7 @@
 
 ## 系统监控长这样
 
-![Muse OS 系统监控](https://muse.ai/files/1443036535567886/1907792463892585/gcwyocxfecv3z2tuw4ftztxp/image-0bdc8100.png)
+![Muse OS 系统监控](system-monitor.png)
 
 CPU、内存、存储实时曲线，数字如实标注来源，测不到的写不可用。
 
